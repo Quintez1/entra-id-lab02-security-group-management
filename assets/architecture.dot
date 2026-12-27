@@ -1,0 +1,27 @@
+digraph G {
+  graph [rankdir=TB, bgcolor="#F8FAFC", pad="0.32", nodesep="0.46", ranksep="0.55", fontname="DejaVu Sans", labelloc=t, label="MICROSOFT ENTRA ID  |  GROUP MEMBERSHIP", fontsize=20, fontcolor="#13243A"];
+  node [shape=box, style="rounded,filled", color="#A6BACD", fontname="DejaVu Sans", fontsize=12, margin="0.19,0.13", fillcolor="#FFFFFF", fontcolor="#13243A"];
+  edge [color="#607D99", fontname="DejaVu Sans", fontsize=10, fontcolor="#344E66", arrowsize=0.7];
+  admin [label="Lab administrator\nCloud-native identity", fillcolor="#E1ECFA"];
+  users [label="Entra ID directory\n6 simulated employee users\nDepartment attribute", fillcolor="#E1ECFA"];
+  admin -> users [label="manage users"];
+  subgraph cluster_assigned {
+    label="ASSIGNED SECURITY GROUPS"; fontsize=12; fontname="DejaVu Sans"; fontcolor="#344E66"; color="#B8C8DA"; style="rounded,dashed"; margin=14;
+    assigned [label="Direct membership assignment\nFinance  ·  HR  ·  IT  ·  Sales"];
+    stale [label="Finance after transfer\nFelicia + Freddy\n2 members retained", fillcolor="#FFF3DD",color="#D6AB5F"];
+    assigned -> stale [label="no automatic removal"];
+  }
+  subgraph cluster_dynamic {
+    label="DYNAMIC SECURITY GROUP"; fontsize=12; fontname="DejaVu Sans"; fontcolor="#344E66"; color="#A3CABF"; style="rounded"; margin=14;
+    rule [label="IAM Lab Finance Dynamic\n(user.department -eq \"Finance\")", fillcolor="#E0F4EC",color="#78B49F"];
+    flow [label="Finance → IT → Finance\n2 → 1 → 2 members\nAutomatic removal and restoration",fillcolor="#E0F4EC",color="#78B49F"];
+    rule -> flow [label="evaluate attribute"];
+  }
+  users -> assigned [label="manual selection"];
+  users -> rule [label="department"];
+  {rank=same; assigned; rule}
+  {rank=same; stale; flow}
+  scope [label="Application / resource authorization\nNot configured or tested", style="rounded,dashed,filled", fillcolor="#F1F3F5",color="#AEB9C3"];
+  stale -> scope [style=dashed, arrowhead=none];
+  flow -> scope [style=dashed, arrowhead=none];
+}

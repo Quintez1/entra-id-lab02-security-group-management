@@ -1,0 +1,6 @@
+group_name,group_type,membership_type,baseline_members,intended_owner,verification_note
+IAM Lab Finance,Security,Assigned,Felicia Dennis; Freddy Diaz,Felicia Dennis,Freddy user-side membership verified; named owner not independently verified
+IAM Lab HR,Security,Assigned,Henry Dukes,Original administrator,Corrected name in place; named owner not independently verified
+IAM Lab IT,Security,Assigned,India Douglas,India Douglas,Refreshed overview showed one owner and member; named owner not independently verified
+IAM Lab Sales,Security,Assigned,Sally Davis,Original administrator,Group-side membership recorded; named owner not independently verified
+IAM Lab Finance Dynamic,Security,Dynamic User,Felicia Dennis; Freddy Diaz,One owner selected during creation,Overview showed two owners; names not independently verified; observed lifecycle 2 to 1 to 2
