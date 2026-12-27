@@ -37,7 +37,7 @@ I used the Entra user department attribute as the source of dynamic membership. 
 |---|---|---|---|
 | Baseline | Finance | Felicia Dennis, Freddy Diaz | Felicia Dennis, Freddy Diaz |
 | Transfer | IT | Felicia Dennis | Felicia Dennis, Freddy Diaz |
-| Rollback | Finance | Felicia Dennis, Freddy Diaz | Not rechecked after rollback |
+| Rollback | Finance | Felicia Dennis, Freddy Diaz | Felicia Dennis, Freddy Diaz |
 
 **Key finding:** I observed an attribute change automatically remove and subsequently restore dynamic group membership. The assigned Finance group retained Freddy during the transfer, demonstrating the potential for stale manual membership. I did not test whether either change affected application sign-in, roles, sessions, permissions, or downstream provisioning.
 
