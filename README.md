@@ -1,3 +1,4 @@
+# Lab 2: Microsoft Entra ID Security Group Management
 ## Overview
 
 I built a department-based identity group structure in a Microsoft Entra ID lab tenant and implemented attribute-driven security group membership. My objective was to compare manually assigned membership with automated membership as a user's department changes, and to demonstrate that the original membership state can be restored.
