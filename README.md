@@ -1,8 +1,3 @@
-# Microsoft Entra ID | Lab 02
-## Security Group Management & Dynamic Membership Automation
-
-**Quintez Pearson** · [GitHub @Quintez1](https://github.com/Quintez1) · December 27, 2026
-
 ![Microsoft Entra ID](https://img.shields.io/badge/Microsoft-Entra%20ID-0078D4?style=flat-square)
 ![Lab status](https://img.shields.io/badge/Group%20membership-Verified-24823D?style=flat-square)
 ![Application access](https://img.shields.io/badge/Application%20access-Not%20tested-6B7280?style=flat-square)
