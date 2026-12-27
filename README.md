@@ -1,7 +1,3 @@
-![Microsoft Entra ID](https://img.shields.io/badge/Microsoft-Entra%20ID-0078D4?style=flat-square)
-![Lab status](https://img.shields.io/badge/Group%20membership-Verified-24823D?style=flat-square)
-![Application access](https://img.shields.io/badge/Application%20access-Not%20tested-6B7280?style=flat-square)
-
 ## Overview
 
 I built a department-based identity group structure in a Microsoft Entra ID lab tenant and implemented attribute-driven security group membership. My objective was to compare manually assigned membership with automated membership as a user's department changes, and to demonstrate that the original membership state can be restored.
